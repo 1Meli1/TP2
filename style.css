@@ -1,0 +1,13 @@
+.carousel img {
+    height: 600px;
+    object-fit: cover;
+}
+
+#carouselExample {
+    width: 600px;
+    margin: 50px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
